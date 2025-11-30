@@ -8,6 +8,8 @@ using csharp_all.Library;
 using csharp_all.Vectors;
 using System;
 using System.Reflection;
+using SharpKnP321.Data;
+using csharp_all.Data;
 
 Console.OutputEncoding = System.Text.Encoding.Unicode;
 //new VectorDemo().Run();
@@ -18,7 +20,8 @@ try
     //new FilesDemo().Run();
     //new ExtensionsDemo().Run();
     //new EventsDemo().Run();
-    new NotifierDemo().Run();
+    //new NotifierDemo().Run();
+    new DataDemo().Run();
 }
 catch (Exception ex)
 {
